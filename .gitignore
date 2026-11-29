@@ -1,0 +1,22 @@
+# 构建产物
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 编辑器
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 系统
+.DS_Store
+Thumbs.db
